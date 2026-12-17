@@ -1,0 +1,14 @@
+# Plain static site: nothing to build.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/assets/modules/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
